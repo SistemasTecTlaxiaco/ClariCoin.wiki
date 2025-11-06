@@ -1,3 +1,5 @@
+
+
 El propósito principal del sistema Claricoin es desarrollar una plataforma Web3 descentralizada que permita:
 
 - Registrar organizaciones y usuarios en la red blockchain.  
