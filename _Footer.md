@@ -1,1 +1,2 @@
-![diagrama de secuencia](https://github.com/user-attachments/assets/ebbe9a1c-3dd7-482a-a0f7-adfe77f44e38)
+
+![diagrama componentes](https://github.com/user-attachments/assets/0863ab97-2174-45b6-bfa8-1355c9d59fa5)
